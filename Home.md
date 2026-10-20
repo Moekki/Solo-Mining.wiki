@@ -16,7 +16,7 @@
 | <img src="images/icons/boss_core.png" width="32"> **Bosses with phases** | 17 boss abilities, enrage and last-stand phases, and an entrance in darkness. → [[Running a Gate]] |
 | <img src="images/icons/abyss_fang.png" width="32"> **Own monsters** | Thirteen custom creatures in Minecraft style, two for each area plus a treasure thief. → [[Monsters]] |
 | <img src="images/icons/ancient_relic.png" width="32"> **Secrets** | Hidden vaults, mimics, buried treasure, caves and hidden traps. → [[Secrets and Traps]] |
-| <img src="images/icons/enchanted_golden_apple.png" width="32"> **Real rewards** | Enchanted books (even Mending), potions, smithing templates and more – and server owners decide what drops. → [[Running a Gate#rewards]] · [[Configuration#solomining_lootjson]] |
+| <img src="images/icons/enchanted_golden_apple.png" width="32"> **Real rewards** | Enchanted books (even Mending), potions, smithing templates and more – and server owners decide what drops. → [Running a Gate](Running-a-Gate#rewards) · [Configuration](Configuration#solomining_lootjson) |
 | <img src="images/icons/hunter_coin.png" width="32"> **Hunter Shop and Hunter Rank** | Spend gate currencies at the trader, climb from Hunter Rank E to S. → [[Hunter Shop]] · [[Hunter Rank and Advancements]] |
 | <img src="images/icons/dungeon_exit_crystal.png" width="32"> **Fair death rules** | Rescue, Drop or Hardcore, announced before you start. → [[Death Modes]] |
 
