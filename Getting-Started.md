@@ -2,7 +2,7 @@
 
 ## 1. Install
 
-Put `solo-mining-<version>.jar` and **GeckoLib** into the `mods` folder of your client (and of your server, if you play on one). Fabric API is required as well.
+Download the Solo Mining file for your Minecraft version and loader (see [Supported versions](Home#supported-versions)) and put it into the `mods` folder of your client – and of your server, if you play on one. You also need **GeckoLib** for your version, and on Fabric **Fabric API**.
 
 > [!WARNING]
 > Gates do not work on **Peaceful**. Monsters cannot exist there, so the mod refuses to build a gate and tells you to change the difficulty. Use Easy or higher.

@@ -5,8 +5,7 @@
 **Gates are opening in your world.** Inspired by *Solo Leveling*, Solo Mining adds dimensional gates that appear near players. Step through one and you enter a whole valley full of monsters: clear the combat zones, defeat the elite guardian, survive the boss entrance and claim the reward chest. Every gate is generated fresh, and its rank is based on the gear you carry.
 
 > [!IMPORTANT]
-> **Requirements:** Minecraft 26.3 with Fabric Loader 0.19.5+, Fabric API and **GeckoLib 5.5.7+**, on Java 25. The mod is needed on **both client and server**.
-> Builds for other Minecraft versions and loaders (Forge, NeoForge, 1.21.1, 26.1.2, 26.2) are released separately.
+> **Solo Mining is needed on both the client and the server**, together with **GeckoLib** for your Minecraft version and loader. On Fabric you also need **Fabric API**. See [Supported versions](#supported-versions).
 
 ## Highlights
 
@@ -39,3 +38,19 @@
 - [[Configuration]] – every option explained
 - [[Compatibility and API]] – integrations, data-driven extension points, IDs
 - [[FAQ and Troubleshooting]]
+
+## Supported versions
+
+Solo Mining is the same mod on every version and loader – gameplay, items, commands and config files are identical. Pick the file that matches your game.
+
+| Minecraft | Fabric | Forge | NeoForge | Java |
+|---|:---:|:---:|:---:|:---:|
+| 26.3 | ✅ | ⏳ as soon as Forge supports 26.3 | ✅ | 25 |
+| 26.2 | ✅ | ✅ | ✅ | 25 |
+| 26.1.2 | ✅ | ✅ | ✅ | 25 |
+| 1.21.1 | ✅ | ✅ | ✅ | 21 |
+
+**Required on every loader:** GeckoLib for your Minecraft version. **On Fabric** additionally Fabric API.
+
+> [!NOTE]
+> Optional integrations (PartyLink, Loyal Companions) only work where those mods exist for your version and loader. Without them, Solo Mining runs normally – see [[Compatibility and API]].

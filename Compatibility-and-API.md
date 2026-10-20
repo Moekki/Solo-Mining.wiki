@@ -2,21 +2,21 @@
 
 ## Required
 
-| Mod | Version | Why |
+| Mod | Loader | Why |
 |---|---|---|
-| Fabric API | any for 26.3 | Events, networking, HUD |
-| **GeckoLib** | 5.5.7 or newer | Models and animations of the custom [[Monsters]] |
+| **GeckoLib** (for your Minecraft version) | all | Models and animations of the custom [[Monsters]] |
+| Fabric API | Fabric only | Events, networking, HUD |
 
 Both are needed on the **client and the server**.
 
 ## Optional integrations
 
-All integrations switch on automatically when the other mod is installed – nothing to configure. Without them, Solo Mining runs normally.
+All integrations switch on automatically when the other mod is installed – nothing to configure. Without them, Solo Mining runs normally. They only work where the other mod exists for your Minecraft version and loader.
 
 | Mod | What changes |
 |---|---|
-| **PartyLink** (1.1.1+) | A party counts as **one group** for natural gates (one gate per party instead of one per player), parties share access to their gate (`portalAccessMode`). |
-| **Loyal Companions** (1.7.0+) | Companions fight along in gates, but deal **at most 3 damage per hit** to gate monsters (`companionMaxDamagePerHit`), and monsters get slightly stronger. Companions are never removed from the gate world. |
+| **PartyLink** | A party counts as **one group** for natural gates (one gate per party instead of one per player), parties share access to their gate (`portalAccessMode`). |
+| **Loyal Companions** | Companions fight along in gates, but deal **at most 3 damage per hit** to gate monsters (`companionMaxDamagePerHit`), and monsters get slightly stronger. Companions are never removed from the gate world. |
 | **World Bosses** | Its bosses can appear as **gate bosses** at the highest ranks (with reduced strength). Its *Worldbreaker* gear counts as the highest gear tier and allows **S+** gates. |
 | **Wild Creatures** | Example entries in `solomining_custom_mobs.json` add its bears and panthers to gates. |
 | Any mob mod | Add its monsters with `solomining_custom_mobs.json` – see [Configuration](Configuration#solomining_custom_mobsjson). |
