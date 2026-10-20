@@ -48,7 +48,7 @@ All integrations switch on automatically when the other mod is installed – not
 
 **Blocks:** `solomining:mining_portal`, `exit_portal`, `ready_pedestal`, `hunter_shop`, `gate_frame`, `gate_frame_lamp`
 
-**Entities:** `solomining:cave_crawler`, `frost_ripper`, `dune_scorpion`, `ember_salamander`, `thorn_brute`, `void_stalker`, `crystal_golem`, `frost_yeti`, `tomb_mummy`, `cinder_imp`, `spore_shambler`, `sculk_hound`, `treasure_goblin`, `hunter_trader`
+**Entities:** `solomining:cave_crawler`, `frost_ripper`, `dune_scorpion`, `ember_salamander`, `thorn_brute`, `void_stalker`, `crystal_golem`, `frost_yeti`, `tomb_mummy`, `cinder_imp`, `spore_shambler`, `sculk_hound`, `shadow_knight`, `riftling`, `bog_toad`, `magma_crab`, `treasure_goblin`, `hunter_trader`
 
 **Biomes:** `solomining:gate/taiga`, `autumn`, `frost_forest`, `ice_spikes`, `dunes`, `canyon`, `basalt_fields`, `ember_grove`, `jungle`, `blossom`, `pale_woods`, `sculk_depths`
 

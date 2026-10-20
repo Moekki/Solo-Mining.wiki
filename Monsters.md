@@ -1,6 +1,6 @@
 # Monsters
 
-Gates are filled with vanilla monsters that fit the area, plus the mod's **own creatures** – two per area, about 40% of the normal enemies together (`gateCreatureShare`). All gate monsters are scaled by the gate rank (see [[Gates and Ranks]]), so the base values below are only the starting point.
+Gates are filled with vanilla monsters that fit the area, plus the mod's **own creatures** – two per area, a third one in four areas, the Riftling everywhere and the Shadow Knight from rank B. Together they make up about 40% of the normal enemies (`gateCreatureShare`). All gate monsters are scaled by the gate rank (see [[Gates and Ranks]]), so the base values below are only the starting point.
 
 > [!NOTE]
 > The creatures are built in Minecraft style (cuboids, pixel textures) and use **GeckoLib** for their animations. Parts of them **glow in the dark**.
@@ -88,6 +88,34 @@ A walking giant mushroom with a glowing cap. **Its spores poison you and make yo
 **Area:** Abyssal Void · **Health:** 26 · **Damage:** 5 · **Speed:** very fast
 
 An eyeless hunter with sculk plates and glowing feelers. It leaps at you, and **where it bites, darkness falls** (Darkness, 4 s).
+
+## Shadow Knight
+<img src="images/mobs/shadow_knight.png" width="360">
+
+**Area:** all areas, **from rank B** · **Health:** 60 · **Damage:** 9 · **Armor:** 10
+
+A knight in dark plate armor with a glowing visor, a cape and a greatsword. One of the toughest regular enemies – **its blade withers you** (Wither, 3 s).
+
+## Riftling
+<img src="images/mobs/riftling.png" width="360">
+
+**Area:** all areas · **Health:** 10 · **Damage:** 3 · **Speed:** very fast
+
+A small creature born from the gate itself, with one big eye and purple crystal spikes. It leaps at you, and **whoever it hits floats for a moment** (Levitation, 1 s).
+
+## Bog Toad
+<img src="images/mobs/bog_toad.png" width="360">
+
+**Area:** Deep Cave, Overgrown Ruin · **Health:** 30 · **Damage:** 4
+
+A bulky toad with warts and bulging eyes. It leaps far – and **its tongue pulls you in**.
+
+## Magma Crab
+<img src="images/mobs/magma_crab.png" width="360">
+
+**Area:** Volcanic Depths, Sand Temple · **Health:** 40 · **Damage:** 6 · **Armor:** 12 · **Fire immune**
+
+An obsidian crab with lava glowing in its cracks. Slow but very heavily armored, and **its claws set you on fire** (3 s).
 
 ## Treasure Goblin
 <img src="images/mobs/treasure_goblin.png" width="360">

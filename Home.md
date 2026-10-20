@@ -14,7 +14,7 @@
 | <img src="images/icons/mining_portal.png" width="32"> **Gates with ranks** | Ranks E to S\*. The rank depends on your armor and weapon, so the challenge grows with you. → [[Gates and Ranks]] |
 | <img src="images/icons/gate_frame.png" width="32"> **Open valleys** | No closed rooms: each gate is a valley under the open sky with combat zones, passes, caves and landmarks across 6 area types and 12 landscapes. → [[Areas and Landscapes]] |
 | <img src="images/icons/boss_core.png" width="32"> **Bosses with phases** | 17 boss abilities, enrage and last-stand phases, and an entrance in darkness. → [[Running a Gate]] |
-| <img src="images/icons/abyss_fang.png" width="32"> **Own monsters** | Thirteen custom creatures in Minecraft style, two for each area plus a treasure thief. → [[Monsters]] |
+| <img src="images/icons/abyss_fang.png" width="32"> **Own monsters** | Seventeen custom creatures in Minecraft style – at least two for each area, some that roam every gate, and a treasure thief. → [[Monsters]] |
 | <img src="images/icons/ancient_relic.png" width="32"> **Secrets** | Hidden vaults, mimics, buried treasure, caves and hidden traps. → [[Secrets and Traps]] |
 | <img src="images/icons/enchanted_golden_apple.png" width="32"> **Real rewards** | Enchanted books (even Mending), potions, smithing templates and more – and server owners decide what drops. → [Running a Gate](Running-a-Gate#rewards) · [Configuration](Configuration#solomining_lootjson) |
 | <img src="images/icons/hunter_coin.png" width="32"> **Hunter Shop and Hunter Rank** | Spend gate currencies at the trader, climb from Hunter Rank E to S. → [[Hunter Shop]] · [[Hunter Rank and Advancements]] |
