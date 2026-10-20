@@ -1,0 +1,74 @@
+# Monsters
+
+Gates are filled with vanilla monsters that fit the area, plus the mod's **own creatures** – about 40% of the normal enemies (`gateCreatureShare`). All gate monsters are scaled by the gate rank (see [[Gates and Ranks]]), so the base values below are only the starting point.
+
+> [!NOTE]
+> The creatures are built in Minecraft style (cuboids, pixel textures) and use **GeckoLib** for their animations. Parts of them **glow in the dark**.
+
+## Cave Crawler
+<img src="images/mobs/cave_crawler.png" width="360">
+
+**Area:** Deep Cave · **Health:** 22 · **Damage:** 4 · **Speed:** fast
+
+A six-legged chitin hunter with glowing spines. It **climbs walls** and pounces like a spider.
+
+## Frost Ripper
+<img src="images/mobs/frost_ripper.png" width="360">
+
+**Area:** Ice Wasteland · **Health:** 26 · **Damage:** 5 · **Speed:** very fast
+
+A wolf-like predator with ice spikes on its back. **Its bite slows you** (Slowness II, 2 s).
+
+## Dune Scorpion
+<img src="images/mobs/dune_scorpion.png" width="360">
+
+**Area:** Sand Temple · **Health:** 24 · **Damage:** 4 · **Armor:** 4
+
+An armored ambush hunter. **Its glowing stinger poisons** (Poison, 3.5 s).
+
+## Ember Salamander
+<img src="images/mobs/ember_salamander.png" width="360">
+
+**Area:** Volcanic Depths · **Health:** 28 · **Damage:** 5 · **Fire immune**
+
+A basalt lizard with glowing cracks. **Whatever it bites catches fire** (4 s).
+
+## Thorn Brute
+<img src="images/mobs/thorn_brute.png" width="360">
+
+**Area:** Overgrown Ruin · **Health:** 44 · **Damage:** 7 · **Speed:** slow
+
+A giant of bark and moss with antlers and glowing mushrooms. Hits hard and **roots you in place** (Slowness III, 3 s).
+
+## Void Stalker
+<img src="images/mobs/void_stalker.png" width="360">
+
+**Area:** Abyssal Void · **Health:** 30 · **Damage:** 6 · **Speed:** fast
+
+A gaunt shadow figure with long claws. **Its touch weakens you** (Weakness, 4 s).
+
+## Treasure Goblin
+<img src="images/mobs/treasure_goblin.png" width="360">
+
+**Area:** any · **Health:** 10 · **Never attacks**
+
+The treasure thief. In some runs it appears with a sack of gold and **runs away from you**. After 40 seconds it vanishes with its loot – catch it first and the loot is yours. See [[Secrets and Traps]].
+
+## Vanilla monsters by area
+
+| Area | Monsters | Elite guardian | Boss |
+|---|---|---|---|
+| Deep Cave | Zombies, skeletons, spiders, cave spiders, drowned | Cave spider / ravager | Ravager |
+| Ice Wasteland | Skeletons, strays, spiders, zombies | Stray / polar bear | Polar bear |
+| Sand Temple | Husks, skeletons, spiders, zombies | Husk / ravager | Ravager |
+| Volcanic Depths | Zombified piglins, magma cubes, blazes, wither skeletons | Blaze / piglin brute | Ravager |
+| Overgrown Ruin | Zombies, spiders, cave spiders, witches, skeletons | Witch / ravager | Ravager |
+| Abyssal Void | Wither skeletons, skeletons, cave spiders, vindicators, zombies | Vindicator / wither skeleton | Wither skeleton |
+
+The elite guardian is the weaker type at lower ranks and the stronger one at higher ranks. Bosses get 5× health on top of the rank scaling and a set of abilities; in rare cases a gate has several bosses. With **World Bosses** installed, its bosses can appear as gate bosses at the highest ranks. More monsters can be added with `solomining_custom_mobs.json` (see [Configuration](Configuration#solomining_custom_mobsjson)).
+
+## Elite guardian and Cave Guardian
+
+- **Elite guardian** – a strengthened monster that appears before the boss in higher-ranked gates. See [Running a Gate](Running-a-Gate#elite-guardian).
+- **Cave Guardian** – from rank S, the deepest chamber of a cave may hold a guardian (60%).
+- **Mimic** – the chest in the hidden vault sometimes bites back (30%).
