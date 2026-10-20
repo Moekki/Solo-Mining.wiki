@@ -37,6 +37,7 @@ All integrations switch on automatically when the other mod is installed – not
 | Extra gate monsters and bosses | `config/solomining_custom_mobs.json` | Per area type, rank range and weight; entries for missing mods are skipped. |
 | Shop offers and prices | `config/solomining_shop.json` | Any item ID, per tab, with Hunter Rank locks. |
 | Extra chest loot | `config/solomining_loot.json` | Any item, enchantments, potions; per chest, rank, area and gate type. |
+| Gate gear repair item | Item tag `solomining:gate_gear_repair` | Add items with a data pack. |
 | Dig site loot | Loot table `solomining:archaeology/gate_dig` | Override it with a data pack. |
 | Landscape biomes | `solomining:gate/<landscape>` | Sky, fog, colours, particles and music of each landscape; override with a data pack. |
 | Gate world | Dimension `solomining:dungeon` | A void dimension; everything in it is placed by the mod. |
@@ -46,9 +47,17 @@ All integrations switch on automatically when the other mod is installed – not
 
 **Items:** `solomining:gate_catalyst`, `gate_tracker`, `dungeon_exit_crystal`, `hunter_coin`, `essence_stone`, `mana_crystal`, `gate_fragment`, `gate_key_fragment`, `frost_shard`, `abyss_fang`, `ancient_relic`, `dungeon_core`, `boss_core`
 
+**Gate gear:** `solomining:<set>_helmet`, `<set>_chestplate`, `<set>_leggings`, `<set>_boots`, `<set>_blade` for the sets `brood`, `colossus`, `pharaoh`, `tyrant`, `treant`, `void`. Armor layers are equipment assets `solomining:<set>`; repair items come from the item tag `solomining:gate_gear_repair` (Boss Core by default).
+
 **Blocks:** `solomining:mining_portal`, `exit_portal`, `ready_pedestal`, `hunter_shop`, `gate_frame`, `gate_frame_lamp`
 
 **Entities:** `solomining:cave_crawler`, `frost_ripper`, `dune_scorpion`, `ember_salamander`, `thorn_brute`, `void_stalker`, `crystal_golem`, `frost_yeti`, `tomb_mummy`, `cinder_imp`, `spore_shambler`, `sculk_hound`, `shadow_knight`, `riftling`, `bog_toad`, `magma_crab`, `treasure_goblin`, `hunter_trader`
+
+**Bosses:** `solomining:brood_queen`, `frost_colossus`, `sand_pharaoh`, `magma_tyrant`, `elder_treant`, `void_lord`
+
+**Projectile:** `solomining:gate_shard` (thrown by ranged creatures and bosses)
+
+**Sounds:** `solomining:entity.<creature>.ambient`, `.hurt`, `.death` for every creature and boss – replace them with a resource pack.
 
 **Biomes:** `solomining:gate/taiga`, `autumn`, `frost_forest`, `ice_spikes`, `dunes`, `canyon`, `basalt_fields`, `ember_grove`, `jungle`, `blossom`, `pale_woods`, `sculk_depths`
 

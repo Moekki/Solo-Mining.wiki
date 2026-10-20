@@ -20,7 +20,7 @@ A **Red Gate** gives one extra point. Your points decide your Hunter Rank:
 | **S** | **100** |
 
 > [!IMPORTANT]
-> The Hunter Rank **unlocks shop offers**: diamond gear from rank C, the Enchanted Golden Apple from rank B, the Totem of Undying from rank A. See [[Hunter Shop]].
+> The Hunter Rank **unlocks shop offers**: diamond gear from rank C, the Enchanted Golden Apple from rank B, the Totem of Undying from rank A. See [[Hunter Shop]]. When you rank up, the chat lists the offers you just unlocked.
 
 Check your progress with `/solomining stats` (or `/solomining stats <player>`): rank, points, points to the next rank, cleared and failed gates, deaths and flawless boss fights.
 

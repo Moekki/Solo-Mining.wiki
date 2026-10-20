@@ -32,16 +32,18 @@ The valley is a landscape under the open sky:
 
 The **info box** at the top of the screen shows the gate, how many monsters are left and the remaining time.
 
+**No more searching for the last monster:** when only a few are left (5 by default) they **glow through walls**, and from 10 left an **arrow in the action bar** points to the nearest one, with its distance and whether it is above or below you.
+
 > [!TIP]
 > Blocks in the gate cannot be broken or placed – except **ore veins**, which are there to be mined, and the hatch of the hidden vault (see [[Secrets and Traps]]).
 
 ## Elite guardian
 
-From **rank A** there may be an **elite guardian**, from **rank S** there always is one (Elite Gates and Red Gates always have one). It appears **after all normal monsters have fallen**, has 2.75× health and 1.5× damage, and must die before the boss can appear. It leaves its **own reward chest**.
+From **rank A** there may be an **elite guardian**, from **rank S** there always is one (Elite Gates and Red Gates always have one). It is **one of the area's own creatures, half again as big**. It appears **after all normal monsters have fallen**, has 2.75× health and 1.5× damage, and must die before the boss can appear. It leaves its **own reward chest**.
 
 ## The boss
 
-When the last monster (or the elite guardian) falls, **darkness covers every player for four seconds** – and when the sight returns, the boss is there.
+When the last monster (or the elite guardian) falls, **darkness covers every player for four seconds** – and when the sight returns, the boss is there, its **name shown as a title** in the middle of the screen. Each area has its own boss – see [Monsters](Monsters#bosses).
 
 Bosses have three phases:
 
@@ -74,13 +76,29 @@ When the boss dies, a **reward chest** opens in the boss zone, with an **Exit Ga
 - Hunter Coins, Essence Stones, Mana Crystals, Gate Fragments, Gate Key Fragments
 - The area's own currency (see [[Items and Blocks]])
 - Dungeon Cores, and from rank S+ a 35% chance for a Boss Core
+- **Gate gear** from rank C: armor pieces and a blade of the boss you just defeated (see [Items and Blocks](Items-and-Blocks#gate-gear))
 - Vanilla treasure: diamonds, emeralds, gold, experience bottles, and at high ranks netherite scrap, echo shards and nether stars
 - **Extra loot** (each with its own chance): **enchanted books** – Mending from rank A –, an enchanted diamond sword or bow, healing and strength potions (fire resistance in the Volcanic Depths), golden apples, an **armor trim template** matching the area, the **netherite upgrade template** from rank S, rare music discs, and a Heart of the Sea in Treasure Gates. The elite guardian's chest and secrets (vault, mimic, treasure goblin) have their own extra loot too.
 
 > [!TIP]
 > Server owners can change all extra loot – chances, items, enchantments, potions, which chest, which rank, area or gate type – in `config/solomining_loot.json`. See [Configuration](Configuration#solomining_lootjson).
 
+In the chat you get a **run summary**: rank, time, monsters defeated, deaths, secrets found and Hunter points gained.
+
+> [!TIP]
+> **Jackpot Gate:** about 3% of all gates are jackpots – announced when you enter. The boss chest holds **twice the loot** plus an extra roll of extra loot.
+
 You also get experience, **Hunter points** (see [[Hunter Rank and Advancements]]) and possibly advancements. Gate monsters themselves do not drop their usual vanilla loot.
+
+## Event zones
+
+Some zones hold an **optional event**: one per gate, two from rank C, three from rank A. Event monsters do not count towards the monsters you must defeat, so you can skip them.
+
+| Event | How to spot it | What to do | Reward |
+|---|---|---|---|
+| **Trial Shrine** | A small blackstone altar with a soul lantern | Step close: **three waves** attack. Defeat all of them within **90 seconds**. | Blessing (Strength, Regeneration, Resistance) and loot |
+| **Ambush** | Nothing – it is hidden | Walk into the zone and you are surrounded. Defeat them all. | Loot left behind |
+| **Seals** | Three blackstone obelisks topped with crying obsidian | Touch an obelisk and it glows for **15 seconds**. Make all three glow **at the same time**. Alone that means running. | A hidden chest |
 
 ## Time limit
 

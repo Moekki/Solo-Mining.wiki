@@ -13,10 +13,11 @@
 |---|---|
 | <img src="images/icons/mining_portal.png" width="32"> **Gates with ranks** | Ranks E to S\*. The rank depends on your armor and weapon, so the challenge grows with you. → [[Gates and Ranks]] |
 | <img src="images/icons/gate_frame.png" width="32"> **Open valleys** | No closed rooms: each gate is a valley under the open sky with combat zones, passes, caves and landmarks across 6 area types and 12 landscapes. → [[Areas and Landscapes]] |
-| <img src="images/icons/boss_core.png" width="32"> **Bosses with phases** | 17 boss abilities, enrage and last-stand phases, and an entrance in darkness. → [[Running a Gate]] |
-| <img src="images/icons/abyss_fang.png" width="32"> **Own monsters** | Seventeen custom creatures in Minecraft style – at least two for each area, some that roam every gate, and a treasure thief. → [[Monsters]] |
-| <img src="images/icons/ancient_relic.png" width="32"> **Secrets** | Hidden vaults, mimics, buried treasure, caves and hidden traps. → [[Secrets and Traps]] |
+| <img src="images/icons/boss_core.png" width="32"> **Six bosses with phases** | A ruler for every area – Brood Queen, Frost Colossus, Sand Pharaoh, Magma Tyrant, Elder Treant, Void Lord – with 17 abilities, enrage and last-stand phases, and an entrance in darkness. → [Monsters](Monsters#bosses) · [[Running a Gate]] |
+| <img src="images/icons/abyss_fang.png" width="32"> **Own monsters** | Seventeen custom creatures in Minecraft style – at least two for each area, some that roam every gate, and a treasure thief. Each with its own sounds and particles, some attack from range. → [[Monsters]] |
+| <img src="images/icons/ancient_relic.png" width="32"> **Secrets** | Hidden vaults, mimics, buried treasure, caves and hidden traps. Optional event zones: Trial Shrine, Ambush and Seals. → [[Secrets and Traps]] · [Event zones](Running-a-Gate#event-zones) |
 | <img src="images/icons/enchanted_golden_apple.png" width="32"> **Real rewards** | Enchanted books (even Mending), potions, smithing templates and more – and server owners decide what drops. → [Running a Gate](Running-a-Gate#rewards) · [Configuration](Configuration#solomining_lootjson) |
+| <img src="images/icons/void_chestplate.png" width="32"> **Gate gear** | Six armor sets with a blade, one per boss, with a set bonus against the dangers of its area. → [Items and Blocks](Items-and-Blocks#gate-gear) |
 | <img src="images/icons/hunter_coin.png" width="32"> **Hunter Shop and Hunter Rank** | Spend gate currencies at the trader, climb from Hunter Rank E to S. → [[Hunter Shop]] · [[Hunter Rank and Advancements]] |
 | <img src="images/icons/dungeon_exit_crystal.png" width="32"> **Fair death rules** | Rescue, Drop or Hardcore, announced before you start. → [[Death Modes]] |
 
@@ -25,14 +26,14 @@
 **Playing**
 - [[Getting Started]] – your first gate in five minutes
 - [[Gates and Ranks]] – how the rank is chosen, gate types, gate modifiers
-- [[Running a Gate]] – waiting room, valley, elite guardian, boss, rewards, time limit, leaving
+- [[Running a Gate]] – waiting room, valley, elite guardian, boss, rewards, event zones, time limit, leaving
 - [[Death Modes]]
 - [[Areas and Landscapes]]
 - [[Monsters]]
 - [[Secrets and Traps]]
 
 **Reference**
-- [[Items and Blocks]]
+- [[Items and Blocks]] – tools, currencies, gate gear, blocks
 - [[Hunter Shop]] – all trades with their prices
 - [[Hunter Rank and Advancements]]
 - [[Commands]]

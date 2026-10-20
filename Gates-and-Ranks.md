@@ -61,6 +61,9 @@ Every gate also rolls a type. It is shown when the gate appears and again in the
 
 At rank S\*, 35% of gates are S\* Special Gates instead. Gates from the Gate Catalyst lean slightly more towards special types.
 
+> [!TIP]
+> **Jackpot Gates:** independent of the type, about **3%** of all gates are jackpots. You are told when you enter, and the boss chest holds **twice the loot**.
+
 ### Red Gates
 
 > [!CAUTION]
@@ -89,4 +92,9 @@ Gates get random modifiers that make every run a bit different: **one from rank 
 - A gate opens near you **every 25–45 minutes** of play time (only in the Overworld by default).
 - On servers, gates are shared: a PartyLink party counts as one group, and without PartyLink the timer is stretched for busy servers.
 - An unused gate **expires after 15 minutes**: it explodes (without breaking blocks) and releases a wave of 10 monsters.
+- Before that, the gate **breaks open** – see below.
 - Server owners can set a **gate plaza** with `/solomining plaza set`; natural gates then open there instead of next to players. See [[Commands]].
+
+### Gate breakout
+
+An ignored gate does not stay quiet. From **half of its lifetime** on, it becomes unstable: the players it opened for get a warning, and **one of the area's creatures breaks out every minute** – up to 4 per gate, and only while the area around the gate is loaded. Entering the gate stops it. Gates on a gate plaza and paused gates never break out. Server owners set the limit with `gateLeakMaxMonsters` (0 = off).

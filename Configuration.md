@@ -44,6 +44,7 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | `expiredPortalMonsterCount` | `10` | Number of monsters in the invasion wave. |
 | `expiredPortalExplosionPower` | `3.0` | Explosion strength (TNT = 4.0). |
 | `expiredPortalExplosionDamagesBlocks` | `false` | Whether the explosion destroys blocks. Off = it only hurts. |
+| `gateLeakMaxMonsters` | `4` | Gate breakout: from half of its lifetime, an ignored gate lets out one of its area's creatures per minute, up to this many. 0 = off. |
 
 ### Gate access and gate plaza
 
@@ -99,6 +100,9 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | `giveExitCrystalOnEnter` | `true` | Every player gets a Dungeon Exit Crystal when entering a gate. |
 | `takeExitCrystalOnLeave` | `true` | The Exit Crystal is taken away again when leaving the gate. |
 | `allowExitDuringDungeon` | `true` | Players may leave while a run is in progress (Exit Crystal, /solomining exit). Red Gates block this anyway, see redGateLocksExit. |
+| `highlightRemainingMonsters` | `5` | When this many normal monsters or fewer are left, they glow through walls. 0 = off. |
+| `remainingMonsterPointer` | `10` | When this many normal monsters or fewer are left, an arrow in the action bar points to the nearest one. 0 = off. |
+| `runSummary` | `true` | After the boss, a summary in chat: time, monsters, deaths, secrets, Hunter points. |
 
 ### Size of a gate
 
@@ -177,6 +181,8 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | `bossIntroDarkness` | `true` | When the last normal monster falls, darkness covers all players and the boss appears inside it. |
 | `bossIntroTicks` | `80` | Length of the boss entrance in ticks (clamped to 20-200). |
 | `bossIntroEffect` | `"darkness"` | Effect used for the entrance: "darkness", "blindness" or "both". Use "blindness" if a client mod removes the Warden darkness. |
+| `gateBosses` | `true` | Every area has its own boss (Brood Queen, Frost Colossus ...). Off = strengthened vanilla monsters as before. |
+| `bossTitle` | `true` | Show the boss name as a title in the middle of the screen when it appears. |
 | `allowDungeonOreMining` | `true` | Ore veins are placed in the valley and may be mined. |
 | `disableDefaultDungeonMonsterDrops` | `true` | Gate monsters do not drop their normal vanilla loot; rewards come from the reward chests. |
 | `useToastMessages` | `true` | Show mod messages as pop-ups in the top right corner. |
@@ -200,6 +206,9 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | `bonusLootRollsPerRank` | `2` | Extra loot rolls per rank step. |
 | `bossCoreDropChanceSPlus` | `0.35` | Chance for a Boss Core in the reward chest from rank S+ (0.35 = 35%). |
 | `gateFragmentDropChance` | `0.45` | Chance for a Gate Fragment below rank C. From rank C it always drops. |
+| `jackpotGateChance` | `0.03` | Chance per gate to be a Jackpot Gate with twice the loot in the boss chest (0.03 = 3%). |
+| `gateEvents` | `true` | Optional event zones in the valley: Trial Shrine, Ambush, Seals (one per gate, two from rank C, three from rank A). |
+| `forcedGateEvents` | `[]` | Fixed event zones instead of random ones, for example `["shrine", "seals"]`. Possible values: `shrine`, `ambush`, `seals`. Empty = random. |
 | `enableBossSkills` | `true` | Bosses use special abilities. |
 | `bossSkillCooldownSeconds` | `10` | Base cooldown between two boss abilities. Shorter at higher ranks and in later boss phases. |
 | `bossSkillMinionBaseCount` | `3` | Minions summoned by summoning abilities; one more per extra ready player. |
@@ -282,6 +291,7 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | Option | Default | What it does |
 |---|---|---|
 | `enableMiniBosses` | `true` | An elite guardian appears before the boss in higher-ranked gates. |
+| `eliteCreatures` | `true` | The elite guardian is one of the area's own creatures, enlarged. Off = a strengthened vanilla monster. |
 | `miniBossFromRankScore` | `4` | Rank from which elite guardians can appear (0 = E, 1 = D, 2 = C, 3 = B, 4 = A, 5 = S, 6 = S+, 7 = S*). |
 | `miniBossGuaranteedFromRankS` | `true` | From rank S there is always an elite guardian. |
 | `miniBossRewardChest` | `true` | The elite guardian leaves its own reward chest. |
@@ -402,6 +412,7 @@ Example – sell a stack of cobblestone for one Hunter Coin on the Supplies tab:
 | <img src="images/icons/netherite_upgrade_smithing_template.png" width="24"> Netherite Upgrade template | boss | 25% + 5% per rank | rank S+ |
 | <img src="images/icons/music_disc_otherside.png" width="24"> Music Disc "otherside" | boss | 5% | rank S+ |
 | <img src="images/icons/heart_of_the_sea.png" width="24"> Heart of the Sea | boss | 8% | Treasure Gate |
+| <img src="images/icons/brood_chestplate.png" width="24"> **Gate gear** – one entry per piece (4 armor pieces + blade, 6 sets = 30 entries) | boss | 5% + 1.5% per rank | rank C+, the set's own area |
 
 Example – a 10% chance for a *Sharpness V* book in Red Gates from rank A:
 

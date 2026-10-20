@@ -28,6 +28,31 @@ All items are in the **Solo Mining** creative tab. None of them is crafted – s
 > [!IMPORTANT]
 > **Boss Cores are the end-game currency.** They buy the strongest items in the shop and cannot be sold for emeralds. Do not trade them away lightly.
 
+## Gate gear
+
+Every boss has its own set: **four armor pieces and a blade**. The values lie **between diamond and netherite** – netherite stays the best you can forge, but a **complete set gives a set bonus** that protects against exactly the dangers of its area, and the blade carries its boss's power.
+
+<img src="images/gear_sets.png" width="600">
+
+| Set | Helmet | Chest | Legs | Boots | Blade | Set bonus (all four pieces) | Blade hits |
+|---|---|---|---|---|---|---|---|
+| **Brood** (Deep Cave) | <img src="images/icons/brood_helmet.png" width="32"> | <img src="images/icons/brood_chestplate.png" width="32"> | <img src="images/icons/brood_leggings.png" width="32"> | <img src="images/icons/brood_boots.png" width="32"> | <img src="images/icons/brood_blade.png" width="32"> Brood Fang | Night vision, immune to poison | poison |
+| **Colossus** (Ice Wasteland) | <img src="images/icons/colossus_helmet.png" width="32"> | <img src="images/icons/colossus_chestplate.png" width="32"> | <img src="images/icons/colossus_leggings.png" width="32"> | <img src="images/icons/colossus_boots.png" width="32"> | <img src="images/icons/colossus_blade.png" width="32"> Colossus Cleaver | Never freezes, immune to slowness | slow down |
+| **Pharaoh** (Sand Temple) | <img src="images/icons/pharaoh_helmet.png" width="32"> | <img src="images/icons/pharaoh_chestplate.png" width="32"> | <img src="images/icons/pharaoh_leggings.png" width="32"> | <img src="images/icons/pharaoh_boots.png" width="32"> | <img src="images/icons/pharaoh_blade.png" width="32"> Pharaoh's Khopesh | Immune to hunger and blindness | weaken |
+| **Tyrant** (Volcanic Depths) | <img src="images/icons/tyrant_helmet.png" width="32"> | <img src="images/icons/tyrant_chestplate.png" width="32"> | <img src="images/icons/tyrant_leggings.png" width="32"> | <img src="images/icons/tyrant_boots.png" width="32"> | <img src="images/icons/tyrant_blade.png" width="32"> Tyrant's Edge | Fire resistance | set on fire |
+| **Treant** (Overgrown Ruin) | <img src="images/icons/treant_helmet.png" width="32"> | <img src="images/icons/treant_chestplate.png" width="32"> | <img src="images/icons/treant_leggings.png" width="32"> | <img src="images/icons/treant_boots.png" width="32"> | <img src="images/icons/treant_blade.png" width="32"> Treant Thorn | Slow regeneration | root in place |
+| **Void** (Abyssal Void) | <img src="images/icons/void_helmet.png" width="32"> | <img src="images/icons/void_chestplate.png" width="32"> | <img src="images/icons/void_leggings.png" width="32"> | <img src="images/icons/void_boots.png" width="32"> | <img src="images/icons/void_blade.png" width="32"> Void Edge | Immune to darkness and weakness | wither |
+
+**Stats:**
+- **Armor:** same armor points as diamond (3/8/6/3), toughness 2.5 (diamond 2, netherite 3), a little knockback resistance, diamond durability.
+- **Blade:** 7.5 attack damage (diamond 7, netherite 8), attack speed 1.6, 1800 durability.
+- Everything is **fire resistant** (does not burn in lava), can be **enchanted** like diamond, and is **repaired with Boss Cores** in an anvil.
+
+> [!IMPORTANT]
+> **Where to get it:** only from the **boss chest** of the matching area, **from rank C**. Each piece has its own chance (5% plus 1.5% per rank step). Server owners can change this in [`solomining_loot.json`](Configuration#solomining_lootjson).
+
+The set bonus only works while you wear **all four pieces of the same set**; the tooltip shows it.
+
 ## Blocks
 
 | | Block | |

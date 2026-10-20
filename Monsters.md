@@ -3,7 +3,9 @@
 Gates are filled with vanilla monsters that fit the area, plus the mod's **own creatures** – two per area, a third one in four areas, the Riftling everywhere and the Shadow Knight from rank B. Together they make up about 40% of the normal enemies (`gateCreatureShare`). All gate monsters are scaled by the gate rank (see [[Gates and Ranks]]), so the base values below are only the starting point.
 
 > [!NOTE]
-> The creatures are built in Minecraft style (cuboids, pixel textures) and use **GeckoLib** for their animations. Parts of them **glow in the dark**.
+> The creatures are built in Minecraft style (cuboids, pixel textures) and use **GeckoLib** for their animations. Parts of them **glow in the dark**, each one leaves its own **particle trail**, has its own **sounds**, and instead of tipping over it **crumbles into particles** when it dies.
+
+Each area also has its own **boss** – see [Bosses](#bosses) below.
 
 ## Cave Crawler
 <img src="images/mobs/cave_crawler.png" width="360">
@@ -45,7 +47,7 @@ A giant of bark and moss with antlers and glowing mushrooms. Hits hard and **roo
 
 **Area:** Abyssal Void · **Health:** 30 · **Damage:** 6 · **Speed:** fast
 
-A gaunt shadow figure with long claws. **Its touch weakens you** (Weakness, 4 s).
+A gaunt shadow figure with long claws. **Its touch weakens you** (Weakness, 4 s). At a distance it **hurls void orbs** (3.5 damage).
 
 ## Crystal Golem
 <img src="images/mobs/crystal_golem.png" width="360">
@@ -59,7 +61,7 @@ A stone giant with amethyst growing from its back and shoulders. Hard to knock b
 
 **Area:** Ice Wasteland · **Health:** 48 · **Damage:** 7
 
-A shaggy white giant with a blue face and ice horns. **Its swing throws you into the air** and slows you (Slowness II, 2.5 s). Mind the fall damage.
+A shaggy white giant with a blue face and ice horns. **Its swing throws you into the air** and slows you (Slowness II, 2.5 s). Mind the fall damage. At a distance it **throws ice shards** (4 damage).
 
 ## Tomb Mummy
 <img src="images/mobs/tomb_mummy.png" width="360">
@@ -73,14 +75,14 @@ A bandaged guardian with a golden collar and glowing eyes. **Its touch drains yo
 
 **Area:** Volcanic Depths · **Health:** 14 · **Damage:** 3 · **Speed:** very fast · **Fire immune**
 
-A small fire devil with glowing horns, bat wings and a tail. Weak on its own, but quick: it **leaps at you and sets you on fire** (3 s).
+A small fire devil with glowing horns, bat wings and a tail. Weak on its own, but quick: it **leaps at you and sets you on fire** (3 s). At a distance it **flings embers** (2 damage).
 
 ## Spore Shambler
 <img src="images/mobs/spore_shambler.png" width="360">
 
 **Area:** Overgrown Ruin · **Health:** 34 · **Damage:** 5
 
-A walking giant mushroom with a glowing cap. **Its spores poison you and make you dizzy** (Poison 3 s, Nausea 5 s).
+A walking giant mushroom with a glowing cap. **Its spores poison you and make you dizzy** (Poison 3 s, Nausea 5 s). At a distance it **throws spore clumps** (3 damage).
 
 ## Sculk Hound
 <img src="images/mobs/sculk_hound.png" width="360">
@@ -124,21 +126,80 @@ An obsidian crab with lava glowing in its cracks. Slow but very heavily armored,
 
 The treasure thief. In some runs it appears with a sack of gold and **runs away from you**. After 40 seconds it vanishes with its loot – catch it first and the loot is yours. See [[Secrets and Traps]].
 
+> [!TIP]
+> **Ranged attackers** (Frost Yeti, Spore Shambler, Cinder Imp, Void Stalker) throw when you are 5–16 blocks away and they can see you. Their shots never hit other gate monsters and never damage the terrain. Close the distance or break line of sight.
+
+## Bosses
+
+Every area has its own ruler. Bosses are **much bigger** than the creatures they are based on, wear a **crown**, and their name appears as a **title on screen** when they arrive. Base values: **100 health, 9 damage, 8 armor**, immune to knockback – then multiplied by the boss factor (5×) and the gate rank. On top come the boss abilities and phases described in [Running a Gate](Running-a-Gate#the-boss).
+
+### Brood Queen
+<img src="images/mobs/brood_queen.png" width="360">
+
+**Area:** Deep Cave · **Melee only**
+
+A giant cave crawler with a pink crest. **Her bite poisons hard** (Poison II, 4 s).
+
+### Frost Colossus
+<img src="images/mobs/frost_colossus.png" width="360">
+
+**Area:** Ice Wasteland · **Throws ice shards** (6 damage)
+
+A towering yeti. **Its blow launches you high into the air** and freezes you in place (Slowness III, 3 s).
+
+### Sand Pharaoh
+<img src="images/mobs/sand_pharaoh.png" width="360">
+
+**Area:** Sand Temple · **Melee only**
+
+A crowned mummy king with glowing eyes. **His touch drains you** (Hunger III, 8 s) and **blinds you** (2 s).
+
+### Magma Tyrant
+<img src="images/mobs/magma_tyrant.png" width="360">
+
+**Area:** Volcanic Depths · **Flings embers** (5 damage) · **Fire immune**
+
+A huge obsidian crab. **Its claws set you on fire** for 5 seconds.
+
+### Elder Treant
+<img src="images/mobs/elder_treant.png" width="360">
+
+**Area:** Overgrown Ruin · **Throws spore clumps** (5 damage)
+
+An ancient giant of bark and moss with blossoming antlers. **Its grip roots you** (Slowness IV, 4 s).
+
+### Void Lord
+<img src="images/mobs/void_lord.png" width="360">
+
+**Area:** Abyssal Void · **Hurls void orbs** (6 damage)
+
+A towering shadow with violet veins. **Its touch weakens you and brings darkness** (Weakness II 5 s, Darkness 3 s).
+
+> [!NOTE]
+> Server owners can switch back to the classic strengthened vanilla bosses with `gateBosses: false` (see [Configuration](Configuration#boss)). With **World Bosses** installed, its bosses can still appear as gate bosses at the highest ranks.
+
+## Elite guardian
+
+The elite guardian is **one of the area's own creatures, enlarged by half** – a giant Frost Yeti, a giant Dune Scorpion and so on. It appears in higher-ranked gates after all normal monsters have fallen. See [Running a Gate](Running-a-Gate#elite-guardian). With `eliteCreatures: false` it is a strengthened vanilla monster instead.
+
 ## Vanilla monsters by area
 
-| Area | Monsters | Elite guardian | Boss |
-|---|---|---|---|
-| Deep Cave | Zombies, skeletons, spiders, cave spiders, drowned | Cave spider / ravager | Ravager |
-| Ice Wasteland | Skeletons, strays, spiders, zombies | Stray / polar bear | Polar bear |
-| Sand Temple | Husks, skeletons, spiders, zombies | Husk / ravager | Ravager |
-| Volcanic Depths | Zombified piglins, magma cubes, blazes, wither skeletons | Blaze / piglin brute | Ravager |
-| Overgrown Ruin | Zombies, spiders, cave spiders, witches, skeletons | Witch / ravager | Ravager |
-| Abyssal Void | Wither skeletons, skeletons, cave spiders, vindicators, zombies | Vindicator / wither skeleton | Wither skeleton |
+Gate creatures make up about 40% of the normal enemies; the rest are vanilla monsters that fit the area:
 
-The elite guardian is the weaker type at lower ranks and the stronger one at higher ranks. Bosses get 5× health on top of the rank scaling and a set of abilities; in rare cases a gate has several bosses. With **World Bosses** installed, its bosses can appear as gate bosses at the highest ranks. More monsters can be added with `solomining_custom_mobs.json` (see [Configuration](Configuration#solomining_custom_mobsjson)).
+| Area | Vanilla monsters | Classic elite / boss (when switched off) |
+|---|---|---|
+| Deep Cave | Zombies, skeletons, spiders, cave spiders, drowned | Cave spider, ravager / Ravager |
+| Ice Wasteland | Skeletons, strays, spiders, zombies | Stray, polar bear / Polar bear |
+| Sand Temple | Husks, skeletons, spiders, zombies | Husk, ravager / Ravager |
+| Volcanic Depths | Zombified piglins, magma cubes, blazes, wither skeletons | Blaze, piglin brute / Ravager |
+| Overgrown Ruin | Zombies, spiders, cave spiders, witches, skeletons | Witch, ravager / Ravager |
+| Abyssal Void | Wither skeletons, skeletons, cave spiders, vindicators, zombies | Vindicator, wither skeleton / Wither skeleton |
 
-## Elite guardian and Cave Guardian
+More monsters can be added with `solomining_custom_mobs.json` (see [Configuration](Configuration#solomining_custom_mobsjson)).
 
-- **Elite guardian** – a strengthened monster that appears before the boss in higher-ranked gates. See [Running a Gate](Running-a-Gate#elite-guardian).
+## Other special enemies
+
 - **Cave Guardian** – from rank S, the deepest chamber of a cave may hold a guardian (60%).
 - **Mimic** – the chest in the hidden vault sometimes bites back (30%).
+- **Event monsters** – waves from the Trial Shrine and the Ambush (see [Running a Gate](Running-a-Gate#event-zones)). They are optional and do not count towards the monsters you must defeat.
+- **Gate breakout** – an ignored gate in your world lets its creatures out (see [Gates and Ranks](Gates-and-Ranks#gate-breakout)).

@@ -20,6 +20,15 @@ The difficulty is probably **Peaceful**. Gates need Easy or higher – the mod t
 ### The gate is too hard / too easy.
 The rank follows your gear (see [[Gates and Ranks]]). Server owners can tune monster strength (`globalMonsterHealthMultiplier`, `globalMonsterDamageMultiplier`), monster numbers (`dungeonMonsterCountMultiplier`) and the boss (`dungeonBossHealthMultiplier`) – see [[Configuration]].
 
+### I cannot find the last monsters.
+When only a few are left they glow through walls, and an arrow in the action bar points to the nearest one (`highlightRemainingMonsters`, `remainingMonsterPointer`).
+
+### How do I repair gate gear?
+In an anvil with **Boss Cores**.
+
+### Monsters are coming out of a gate in my world.
+That is the **gate breakout**: a gate left alone for half its lifetime lets out up to 4 creatures. Enter it, or set `gateLeakMaxMonsters` to 0. See [Gates and Ranks](Gates-and-Ranks#gate-breakout).
+
 ### I cannot change my armor.
 Armor is locked once a run has started, because the rank was calculated from it. It unlocks when you leave.
 
