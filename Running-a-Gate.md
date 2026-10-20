@@ -75,6 +75,10 @@ When the boss dies, a **reward chest** opens in the boss zone, with an **Exit Ga
 - The area's own currency (see [[Items and Blocks]])
 - Dungeon Cores, and from rank S+ a 35% chance for a Boss Core
 - Vanilla treasure: diamonds, emeralds, gold, experience bottles, and at high ranks netherite scrap, echo shards and nether stars
+- **Extra loot** (each with its own chance): **enchanted books** – Mending from rank A –, an enchanted diamond sword or bow, healing and strength potions (fire resistance in the Volcanic Depths), golden apples, an **armor trim template** matching the area, the **netherite upgrade template** from rank S, rare music discs, and a Heart of the Sea in Treasure Gates. The elite guardian's chest and secrets (vault, mimic, treasure goblin) have their own extra loot too.
+
+> [!TIP]
+> Server owners can change all extra loot – chances, items, enchantments, potions, which chest, which rank, area or gate type – in `config/solomining_loot.json`. See [Configuration](Configuration#solomining_lootjson).
 
 You also get experience, **Hunter points** (see [[Hunter Rank and Advancements]]) and possibly advancements. Gate monsters themselves do not drop their usual vanilla loot.
 

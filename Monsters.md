@@ -1,6 +1,6 @@
 # Monsters
 
-Gates are filled with vanilla monsters that fit the area, plus the mod's **own creatures** – about 40% of the normal enemies (`gateCreatureShare`). All gate monsters are scaled by the gate rank (see [[Gates and Ranks]]), so the base values below are only the starting point.
+Gates are filled with vanilla monsters that fit the area, plus the mod's **own creatures** – two per area, about 40% of the normal enemies together (`gateCreatureShare`). All gate monsters are scaled by the gate rank (see [[Gates and Ranks]]), so the base values below are only the starting point.
 
 > [!NOTE]
 > The creatures are built in Minecraft style (cuboids, pixel textures) and use **GeckoLib** for their animations. Parts of them **glow in the dark**.
@@ -46,6 +46,48 @@ A giant of bark and moss with antlers and glowing mushrooms. Hits hard and **roo
 **Area:** Abyssal Void · **Health:** 30 · **Damage:** 6 · **Speed:** fast
 
 A gaunt shadow figure with long claws. **Its touch weakens you** (Weakness, 4 s).
+
+## Crystal Golem
+<img src="images/mobs/crystal_golem.png" width="360">
+
+**Area:** Deep Cave · **Health:** 50 · **Damage:** 8 · **Armor:** 8 · **Speed:** slow
+
+A stone giant with amethyst growing from its back and shoulders. Hard to knock back – and **its blow sends you flying**.
+
+## Frost Yeti
+<img src="images/mobs/frost_yeti.png" width="360">
+
+**Area:** Ice Wasteland · **Health:** 48 · **Damage:** 7
+
+A shaggy white giant with a blue face and ice horns. **Its swing throws you into the air** and slows you (Slowness II, 2.5 s). Mind the fall damage.
+
+## Tomb Mummy
+<img src="images/mobs/tomb_mummy.png" width="360">
+
+**Area:** Sand Temple · **Health:** 30 · **Damage:** 5 · **Armor:** 2
+
+A bandaged guardian with a golden collar and glowing eyes. **Its touch drains you** (Hunger II, 7 s) and **blinds you for a moment**.
+
+## Cinder Imp
+<img src="images/mobs/cinder_imp.png" width="360">
+
+**Area:** Volcanic Depths · **Health:** 14 · **Damage:** 3 · **Speed:** very fast · **Fire immune**
+
+A small fire devil with glowing horns, bat wings and a tail. Weak on its own, but quick: it **leaps at you and sets you on fire** (3 s).
+
+## Spore Shambler
+<img src="images/mobs/spore_shambler.png" width="360">
+
+**Area:** Overgrown Ruin · **Health:** 34 · **Damage:** 5
+
+A walking giant mushroom with a glowing cap. **Its spores poison you and make you dizzy** (Poison 3 s, Nausea 5 s).
+
+## Sculk Hound
+<img src="images/mobs/sculk_hound.png" width="360">
+
+**Area:** Abyssal Void · **Health:** 26 · **Damage:** 5 · **Speed:** very fast
+
+An eyeless hunter with sculk plates and glowing feelers. It leaps at you, and **where it bites, darkness falls** (Darkness, 4 s).
 
 ## Treasure Goblin
 <img src="images/mobs/treasure_goblin.png" width="360">

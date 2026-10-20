@@ -36,6 +36,7 @@ All integrations switch on automatically when the other mod is installed – not
 |---|---|---|
 | Extra gate monsters and bosses | `config/solomining_custom_mobs.json` | Per area type, rank range and weight; entries for missing mods are skipped. |
 | Shop offers and prices | `config/solomining_shop.json` | Any item ID, per tab, with Hunter Rank locks. |
+| Extra chest loot | `config/solomining_loot.json` | Any item, enchantments, potions; per chest, rank, area and gate type. |
 | Dig site loot | Loot table `solomining:archaeology/gate_dig` | Override it with a data pack. |
 | Landscape biomes | `solomining:gate/<landscape>` | Sky, fog, colours, particles and music of each landscape; override with a data pack. |
 | Gate world | Dimension `solomining:dungeon` | A void dimension; everything in it is placed by the mod. |
@@ -47,7 +48,7 @@ All integrations switch on automatically when the other mod is installed – not
 
 **Blocks:** `solomining:mining_portal`, `exit_portal`, `ready_pedestal`, `hunter_shop`, `gate_frame`, `gate_frame_lamp`
 
-**Entities:** `solomining:cave_crawler`, `frost_ripper`, `dune_scorpion`, `ember_salamander`, `thorn_brute`, `void_stalker`, `treasure_goblin`, `hunter_trader`
+**Entities:** `solomining:cave_crawler`, `frost_ripper`, `dune_scorpion`, `ember_salamander`, `thorn_brute`, `void_stalker`, `crystal_golem`, `frost_yeti`, `tomb_mummy`, `cinder_imp`, `spore_shambler`, `sculk_hound`, `treasure_goblin`, `hunter_trader`
 
 **Biomes:** `solomining:gate/taiga`, `autumn`, `frost_forest`, `ice_spikes`, `dunes`, `canyon`, `basalt_fields`, `ember_grove`, `jungle`, `blossom`, `pale_woods`, `sculk_depths`
 

@@ -1,11 +1,12 @@
 # Configuration
 
-Solo Mining has four config files in the `config` folder of your game or server. They are created on the first start.
+Solo Mining has five config files in the `config` folder of your game or server. They are created on the first start.
 
 | File | What it controls |
 |---|---|
 | [`solomining.json`](#solominingjson) | Everything about gates, runs, monsters, bosses, valleys, death and progression |
 | [`solomining_shop.json`](#solomining_shopjson) | The Hunter Shop: offers and prices |
+| [`solomining_loot.json`](#solomining_lootjson) | Extra chest loot: enchanted books, potions, templates … |
 | [`solomining_custom_mobs.json`](#solomining_custom_mobsjson) | Extra monsters and bosses, also from other mods |
 | [`solomining-update.json`](#solomining-updatejson) | The update notification |
 
@@ -349,6 +350,85 @@ Example – sell a stack of cobblestone for one Hunter Coin on the Supplies tab:
 
 > [!NOTE]
 > When the mod is updated, **new default offers are added** to your file without touching the prices you changed.
+
+## solomining_loot.json
+
+**Extra chest loot** on top of the normal gate rewards: enchanted books, potions, smithing templates – or any item from any mod. Every entry is rolled **once per chest** with its own chance.
+
+| Option | Default | What it does |
+|---|---|---|
+| `enabled` | `true` | Turn the extra loot on or off. Off = only the normal gate loot. |
+| `entries` | *see below* | The loot entries. |
+
+**Fields of an entry:**
+
+| Field | Meaning |
+|---|---|
+| `enabled` | `false` switches the entry off. |
+| `item` | Item ID, for example `"minecraft:book"` or `"othermod:item"`. Unknown IDs are skipped with a warning. |
+| `minCount`, `maxCount` | How many. |
+| `chance` | Base chance from 0 to 1 (`0.25` = 25%). |
+| `chancePerRank` | Added per rank step (E = 0 … S\* = 7). `0.05` adds 20% at rank A. |
+| `chests` | Which chests: `boss` (reward chest), `elite` (elite guardian chest), `secret` (hidden vault, mimic, treasure goblin). Empty = all. |
+| `minRank`, `maxRank` | Rank range: `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS`, `S_STAR`. |
+| `themes` | Area types: `deep_cave`, `ice_wasteland`, `sand_temple`, `volcanic_depths`, `overgrown_ruin`, `abyssal_void`. Empty = all. |
+| `gateTypes` | `NORMAL`, `TREASURE`, `ELITE`, `BOSS`, `RED`, `S_STAR_SPECIAL`. Empty = all. |
+| `requiresMod` | Only if this mod is installed. Empty = always. |
+| `enchantRandomly` | `""` = no; `"table"` = like an enchanting table; `"treasure"` = can also roll treasure enchantments such as Mending (never curses). |
+| `enchantLevel`, `enchantLevelPerRank` | Enchanting power, like enchanting table levels (30 = best table), plus this much per rank step. |
+| `enchantments` | Fixed enchantments, for example `{"minecraft:mending": 1}`. A plain book becomes an enchanted book. |
+| `potion` | Potion type for potions and tipped arrows, for example `"minecraft:strong_healing"`. |
+
+> [!TIP]
+> `"item": "minecraft:book"` with `"enchantRandomly": "table"` gives a **random enchanted book** whose quality grows with the rank.
+
+**Default entries:**
+
+| Item | Chests | Chance | Condition |
+|---|---|---|---|
+| <img src="images/icons/enchanted_book.png" width="24"> Random enchanted book (power 10 + 3 per rank) | boss | 55% + 5% per rank | – |
+| <img src="images/icons/enchanted_book.png" width="24"> Second random enchanted book (power 20 + 2 per rank) | boss | 35% + 4% per rank | rank B+ |
+| <img src="images/icons/enchanted_book.png" width="24"> Random enchanted book (power 12 + 3 per rank) | elite | 30% + 3% per rank | – |
+| <img src="images/icons/enchanted_book.png" width="24"> Random treasure book (can be Mending, power 15 + 2 per rank) | secret | 20% + 2% per rank | – |
+| <img src="images/icons/enchanted_book.png" width="24"> Mending book | boss | 6% + 1% per rank | rank A+ |
+| <img src="images/icons/diamond_sword.png" width="24"> Enchanted diamond sword | boss | 10% + 2% per rank | rank A+ |
+| <img src="images/icons/bow.png" width="24"> Enchanted bow | boss, elite | 12% | rank B+ |
+| <img src="images/icons/potion.png" width="24"> Potion of Healing II ×1–2 | boss, elite | 35% | – |
+| <img src="images/icons/potion.png" width="24"> Potion of Strength (long) | boss | 20% + 2% per rank | rank C+ |
+| <img src="images/icons/potion.png" width="24"> Potion of Fire Resistance (long) | boss, elite | 45% | Volcanic Depths |
+| <img src="images/icons/golden_apple.png" width="24"> Golden Apple ×1–2 | boss, secret | 25% + 3% per rank | – |
+| <img src="images/icons/name_tag.png" width="24"> Name Tag | secret, elite | 12% | – |
+| <img src="images/icons/armor_trim.png" width="24"> Armor trim template (Vex, Sentry, Dune, Rib, Wild, Ward – one per area) | boss, secret | 15% | matching area |
+| <img src="images/icons/netherite_upgrade_smithing_template.png" width="24"> Netherite Upgrade template | boss | 25% + 5% per rank | rank S+ |
+| <img src="images/icons/music_disc_otherside.png" width="24"> Music Disc "otherside" | boss | 5% | rank S+ |
+| <img src="images/icons/heart_of_the_sea.png" width="24"> Heart of the Sea | boss | 8% | Treasure Gate |
+
+Example – a 10% chance for a *Sharpness V* book in Red Gates from rank A:
+
+```json
+{
+  "enabled": true,
+  "item": "minecraft:book",
+  "minCount": 1,
+  "maxCount": 1,
+  "chance": 0.1,
+  "chancePerRank": 0.0,
+  "chests": ["boss"],
+  "minRank": "A",
+  "maxRank": "S_STAR",
+  "themes": [],
+  "gateTypes": ["RED"],
+  "requiresMod": "",
+  "enchantRandomly": "",
+  "enchantLevel": 10,
+  "enchantLevelPerRank": 3,
+  "enchantments": { "minecraft:sharpness": 5 },
+  "potion": ""
+}
+```
+
+> [!NOTE]
+> When the mod is updated, new default entries are added to your file without touching the entries you changed.
 
 ## solomining_custom_mobs.json
 
