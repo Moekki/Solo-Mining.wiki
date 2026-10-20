@@ -159,7 +159,7 @@ A crowned mummy king with glowing eyes. **His touch drains you** (Hunger III, 8 
 
 **Area:** Volcanic Depths · **Flings embers** (5 damage) · **Fire immune**
 
-A huge obsidian crab. **Its claws set you on fire** for 5 seconds.
+A giant basalt lizard with horns and a crest of embers. **Its bite sets you on fire** for 5 seconds.
 
 ### Elder Treant
 <img src="images/mobs/elder_treant.png" width="360">
