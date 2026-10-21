@@ -218,7 +218,7 @@ A violet worm with a glowing ring mouth. **It withers you** (2.5 s) and **heals 
 
 **Area:** any · **Health:** 10 · **Never attacks**
 
-The treasure thief. In some runs it appears with a sack of gold and **runs away from you**. After 40 seconds it vanishes with its loot – catch it first and the loot is yours. See [[Secrets and Traps]].
+The treasure thief. In some runs it appears with a sack of gold and **runs away from you**. After 40 seconds it **tries to vanish**: it swirls for 2 seconds – **hit it to stop the escape**. It stumbles and tries again 10 seconds later; you can stop it **three times**. Catch it and the loot is yours. See [[Secrets and Traps]].
 
 > [!TIP]
 > **Ranged attackers** (Frost Yeti, Spore Shambler, Cinder Imp, Void Stalker, Tunnel Miner, Frost Wraith, Desert Cobra, Ash Elemental) throw when you are 5–16 blocks away and they can see you. Their shots never hit other gate monsters and never damage the terrain. Close the distance or break line of sight.

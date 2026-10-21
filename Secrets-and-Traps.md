@@ -17,7 +17,7 @@ Small dig sites of gravel (sand in the Sand Temple) hide **suspicious blocks**. 
 
 ## Treasure Goblin
 
-In about one run out of three, a **Treasure Goblin** appears with a sack of gold. It never attacks – it runs. After **40 seconds** it vanishes together with its loot. Catch it and the loot drops. See [Monsters](Monsters#treasure-goblin).
+In about one run out of three, a **Treasure Goblin** appears with a sack of gold. It never attacks – it runs. After **40 seconds** it tries to vanish with its loot – but while it swirls for 2 seconds, **a hit stops the escape** (up to three times, 10 more seconds each). Catch it and the loot drops. See [Monsters](Monsters#treasure-goblin).
 
 ## Caves
 

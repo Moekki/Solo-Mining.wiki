@@ -272,7 +272,8 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | `mimicChance` | `0.3` | Chance that the chest in the hidden vault is a Mimic. |
 | `buriedTreasureSites` | `2` | Maximum number of dig sites with suspicious sand or gravel per run. |
 | `treasureThiefChance` | `0.35` | Chance per run that a Treasure Goblin appears. |
-| `treasureThiefSeconds` | `40` | How long the Treasure Goblin stays before it vanishes with its loot. |
+| `treasureThiefSeconds` | `40` | How long the Treasure Goblin stays before it tries to vanish with its loot. |
+| `treasureThiefInterrupts` | `3` | How often a hit can stop the Treasure Goblin while it charges its escape (2 seconds of swirling particles). Each stop gives you 10 more seconds. 0 = it vanishes at once. |
 
 ### Progression
 
