@@ -51,9 +51,9 @@ All integrations switch on automatically when the other mod is installed – not
 
 **Blocks:** `solomining:mining_portal`, `exit_portal`, `ready_pedestal`, `hunter_shop`, `gate_frame`, `gate_frame_lamp`
 
-**Entities:** `solomining:cave_crawler`, `frost_ripper`, `dune_scorpion`, `ember_salamander`, `thorn_brute`, `void_stalker`, `crystal_golem`, `frost_yeti`, `tomb_mummy`, `cinder_imp`, `spore_shambler`, `sculk_hound`, `shadow_knight`, `riftling`, `bog_toad`, `magma_crab`, `treasure_goblin`, `hunter_trader`
+**Entities:** `solomining:cave_crawler`, `frost_ripper`, `dune_scorpion`, `ember_salamander`, `thorn_brute`, `void_stalker`, `crystal_golem`, `frost_yeti`, `tomb_mummy`, `cinder_imp`, `spore_shambler`, `sculk_hound`, `shadow_knight`, `riftling`, `bog_toad`, `magma_crab`, `tunnel_miner`, `burrow_worm`, `frost_wraith`, `glacier_beetle`, `jackal_guard`, `desert_cobra`, `lava_hound`, `ash_elemental`, `vine_lasher`, `moss_stag`, `void_mantis`, `void_leech`, `treasure_goblin`, `hunter_trader`
 
-**Bosses:** `solomining:brood_queen`, `frost_colossus`, `sand_pharaoh`, `magma_tyrant`, `elder_treant`, `void_lord`
+**Bosses:** `solomining:brood_queen`, `frost_colossus`, `sand_pharaoh`, `magma_tyrant`, `elder_treant`, `void_lord`, `deep_wyrm`, `frost_queen`, `sand_sphinx`, `lava_giant`, `thorn_witch`, `abyss_eye`
 
 **Projectile:** `solomining:gate_shard` (thrown by ranged creatures and bosses)
 

@@ -43,7 +43,7 @@ From **rank A** there may be an **elite guardian**, from **rank S** there always
 
 ## The boss
 
-When the last monster (or the elite guardian) falls, **darkness covers every player for four seconds** – and when the sight returns, the boss is there, its **name shown as a title** in the middle of the screen. Each area has its own boss – see [Monsters](Monsters#bosses).
+When the last monster (or the elite guardian) falls, **darkness covers every player for four seconds** – and when the sight returns, the boss is there, its **name shown as a title** in the middle of the screen. Each area has two bosses of its own, one per gate – see [Monsters](Monsters#bosses).
 
 Bosses have three phases:
 
@@ -68,6 +68,7 @@ Before an ability hits, the boss warns with **particles and a sound** (1.5 secon
 | Frost Field, Glacial Chains, Blizzard | Ice | Normal / Enraged | Frozen ground, rooted legs, blinding snow |
 | Sand Tomb, Scorching Winds, Tomb Quake | Sand (and Volcanic) | Normal / Enraged | Sand traps, burning winds, pull to the centre |
 | Abyss Web, Shadow Blink, Abyss Roar | Cave (and Ruin, Abyss) | Normal / Enraged | New beasts, teleport next to you, darkness |
+| **Signature attack** | its own boss only | Normal | One per ruler, used often: Brood Swarm, Avalanche Leap, Royal Guard, Molten Charge, Root Grasp, Void Pull, Burrow Strike, Frost Nova, Sand Vortex, Eruption, Thorn Summons, Gaze Beam – see [Monsters](Monsters#bosses) |
 
 ## Rewards
 
