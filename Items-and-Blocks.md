@@ -34,6 +34,8 @@ Every boss has its own set: **four armor pieces and a blade**. The values lie **
 
 <img src="images/gear_sets.png" width="600">
 
+Each set has its **own colors and its own blade shape**, so none of it can be mistaken for vanilla armor or tools.
+
 | Set | Helmet | Chest | Legs | Boots | Blade | Set bonus (all four pieces) | Blade hits |
 |---|---|---|---|---|---|---|---|
 | **Brood** (Deep Cave) | <img src="images/icons/brood_helmet.png" width="32"> | <img src="images/icons/brood_chestplate.png" width="32"> | <img src="images/icons/brood_leggings.png" width="32"> | <img src="images/icons/brood_boots.png" width="32"> | <img src="images/icons/brood_blade.png" width="32"> Brood Fang | Night vision, immune to poison | poison |

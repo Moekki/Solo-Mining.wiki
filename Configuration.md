@@ -102,6 +102,8 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | `allowExitDuringDungeon` | `true` | Players may leave while a run is in progress (Exit Crystal, /solomining exit). Red Gates block this anyway, see redGateLocksExit. |
 | `highlightRemainingMonsters` | `5` | When this many normal monsters or fewer are left, they glow through walls. 0 = off. |
 | `remainingMonsterPointer` | `10` | When this many normal monsters or fewer are left, an arrow in the action bar points to the nearest one. 0 = off. |
+| `gateLightBeams` | `true` | A light beam in the color of the rank stands over every open gate in your world, so you can find it from far away. |
+| `rewardChestLightBeams` | `true` | A golden light beam stands over the reward chests (boss and elite guardian) as long as they still contain items. |
 | `runSummary` | `true` | After the boss, a summary in chat: time, monsters, deaths, secrets, Hunter points. |
 
 ### Size of a gate

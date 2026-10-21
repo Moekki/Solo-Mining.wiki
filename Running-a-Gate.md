@@ -14,6 +14,10 @@ Entering a gate takes you to the waiting room, a small platform in the gate worl
 
 The waiting room tells you everything about the gate: **rank, gate type, modifiers, death mode** and whether it is a **Red Gate**. This is your last chance to turn back.
 
+The waiting room already **looks like the area** you are about to enter: ice and snow for the Ice Wasteland, sandstone for the Sand Temple, blackstone for the Volcanic Depths, and so on. The seal in the middle and the four gate obelisks are the same everywhere, so you always recognize it.
+
+<img src="images/lobbies.png" width="600">
+
 > [!NOTE]
 > **Your armor is locked** once the run starts. The rank was calculated from your gear, so you cannot swap in better armor afterwards. Weapons, food and everything else stay free.
 
@@ -23,7 +27,7 @@ After the start, the valley is generated piece by piece so the server keeps runn
 
 ## The valley
 
-The valley is a landscape under the open sky:
+The valley is a landscape under the open sky, with its own drifting particles per landscape (fireflies, falling leaves, ash, snow or petals):
 
 - **Combat zones** – flat areas with rock ridges, platforms, ruins and a landmark. Monsters wait here.
 - **Passes** – walkable paths between the zones, with mountain ridges in between.
@@ -34,16 +38,22 @@ The **info box** at the top of the screen shows the gate, how many monsters are 
 
 **No more searching for the last monster:** when only a few are left (5 by default) they **glow through walls**, and from 10 left an **arrow in the action bar** points to the nearest one, with its distance and whether it is above or below you.
 
+Monsters that join the fight later (boss minions, ambushes, waves from an event zone, a gate breaking open) **rise out of the ground** with dust and a sound, so you see where they come from.
+
 > [!TIP]
 > Blocks in the gate cannot be broken or placed – except **ore veins**, which are there to be mined, and the hatch of the hidden vault (see [[Secrets and Traps]]).
 
 ## Elite guardian
 
-From **rank A** there may be an **elite guardian**, from **rank S** there always is one (Elite Gates and Red Gates always have one). It is **one of the area's own creatures, half again as big**. It appears **after all normal monsters have fallen**, has 2.75× health and 1.5× damage, and must die before the boss can appear. It leaves its **own reward chest**.
+From **rank A** there may be an **elite guardian**, from **rank S** there always is one (Elite Gates and Red Gates always have one). It is **one of the area's own creatures, half again as big**. It appears **after all normal monsters have fallen**, has 2.75× health and 1.5× damage, and must die before the boss can appear. It leaves its **own reward chest**. You recognize it by the **glowing ring** around it, in the color of the gate rank.
 
 ## The boss
 
 When the last monster (or the elite guardian) falls, **darkness covers every player for four seconds** – and when the sight returns, the boss is there, its **name shown as a title** in the middle of the screen. Each area has two bosses of its own, one per gate – see [Monsters](Monsters#bosses).
+
+While the boss lives, the **info box shows its name and a health bar** in the color of its area. Two small notches at 50% and 25% mark where it enters its next phase.
+
+<img src="images/hud_boss.png" width="360">
 
 Bosses have three phases:
 
@@ -72,7 +82,7 @@ Before an ability hits, the boss warns with **particles and a sound** (1.5 secon
 
 ## Rewards
 
-When the boss dies, a **reward chest** opens in the boss zone, with an **Exit Gate** right next to it. The loot depends on the rank, the gate type, the area and the modifiers:
+When the boss dies, a **reward chest** opens in the boss zone, with an **Exit Gate** right next to it. A **golden light beam** stands over the chest as long as something is left in it, so you find it from across the valley (server owners can turn it off with `rewardChestLightBeams`). The loot depends on the rank, the gate type, the area and the modifiers:
 
 - Hunter Coins, Essence Stones, Mana Crystals, Gate Fragments, Gate Key Fragments
 - The area's own currency (see [[Items and Blocks]])

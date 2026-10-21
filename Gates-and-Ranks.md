@@ -37,6 +37,12 @@ When the run starts, the rank is calculated again from **all ready players** (by
 
 Monster numbers are then multiplied by `dungeonMonsterCountMultiplier` (default **1.4**) and by the gate type. Higher ranks also mean more combat zones (6 at rank E, up to 16), an elite guardian, harsher [[Death Modes]] and more loot.
 
+## Finding a gate
+
+Every open gate has a **light beam** in the color of its rank, visible from far away and at night. It disappears together with the gate.
+
+<img src="images/light_beams.png" width="600">
+
 ## Gate types
 
 Every gate also rolls a type. It is shown when the gate appears and again in the waiting room.
