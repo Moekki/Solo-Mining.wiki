@@ -47,12 +47,12 @@ Solo Mining is the same mod on every version and loader – gameplay, items, com
 
 | Minecraft | Fabric | Forge | NeoForge | Java |
 |---|:---:|:---:|:---:|:---:|
-| 26.3 | ✅ | ⏳ as soon as Forge supports 26.3 | ✅ | 25 |
+| 26.3 | ✅ | ✅ | ✅ | 25 |
 | 26.2 | ✅ | ✅ | ✅ | 25 |
 | 26.1.2 | ✅ | ✅ | ✅ | 25 |
 | 1.21.1 | ✅ | ✅ | ✅ | 21 |
 
-**Required on every loader:** GeckoLib for your Minecraft version. **On Fabric** additionally Fabric API.
+**Required on every loader:** GeckoLib for your Minecraft version (GeckoLib 4 on 1.21.1, GeckoLib 5 on 26.x). **On Fabric** additionally Fabric API; on Fabric 1.21.1 use Fabric Loader 0.17 or newer.
 
 > [!NOTE]
 > Optional integrations (PartyLink, Loyal Companions) only work where those mods exist for your version and loader. Without them, Solo Mining runs normally – see [[Compatibility and API]].
