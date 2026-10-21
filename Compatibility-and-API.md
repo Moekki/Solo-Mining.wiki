@@ -27,8 +27,46 @@ All integrations switch on automatically when the other mod is installed – not
 
 ## API
 
-> [!NOTE]
-> **Solo Mining does not have a Java API (yet).** Other mods can extend it through the **data-driven files** below and the **IDs** listed on this page. If you need a hook for your mod, open an issue.
+Other mods can open gates through a small Java API in the package `com.mki.solomining.api`. Everything runs on the **server thread**. Treat Solo Mining as an optional dependency (`compileOnly`) and check that it is loaded before calling it.
+
+### Opening a gate
+
+```java
+Optional<UUID> gate = SoloMiningApi.spawnGate(GateRequest.at(level, pos)
+        .rank("S+")              // E D C B A S S+ S*   (default: E)
+        .type("boss")            // normal treasure elite boss red s_star_special
+        .landscape("canyon")     // decides the area, monsters and rulers
+        .ruler(2)                // which of the area's two rulers: 1 or 2
+        .expiresInMinutes(0));   // 0 = never expires, never breaks open
+```
+
+| Option | Default | Meaning |
+|---|---|---|
+| `rank(String)` | `E` | Gate rank. |
+| `rankFixed(boolean)` | `true` | `false` = recalculate the rank from the players' gear when the run starts, like a natural gate. |
+| `type(String)` | `normal` | Gate type. |
+| `landscape(String)` | random | Landscape inside the gate. |
+| `ruler(int)` | random | Ruler 1 or 2 of the area. |
+| `allowPlayer(UUID)` | – | Allow a player in. Naming players makes the gate theirs. |
+| `openToEveryone(boolean)` | `true` if no player is named | Anyone may enter, regardless of `portalAccessMode`. |
+| `expiresInMinutes(int)` | `portalExpireMinutes` | When an unused gate expires. `0` = never. |
+| `searchRadius(int)` | `8` | How far from `pos` a free spot may be searched (0–32). The spot needs solid, dry ground and room for the frame. |
+| `announce(boolean)` | `true` | Tell players about the gate (chat line and marker). |
+
+`spawnGate` returns the gate's id, or an empty `Optional` if there was no free spot. Unknown names throw an `IllegalArgumentException`.
+
+### Other methods
+
+| Method | What it does |
+|---|---|
+| `SoloMiningApi.closeGate(server, id)` | Remove a gate nobody is inside. Returns `false` while a run is in progress. |
+| `SoloMiningApi.gates()` | All gates currently standing: id, dimension, position, rank, type, entered, running. |
+| `SoloMiningApi.isGateMonster(entity)` | Is this one of the monsters or rulers of a gate run? |
+| `SoloMiningApi.isInGate(player)` | Is the player in the gate world (waiting room or valley)? |
+| `SoloMiningApi.ranks()` / `gateTypes()` / `landscapes()` | The accepted names. |
+| `SoloMiningApi.API_VERSION` | Raised whenever methods are added. |
+
+Without code, the same is available to command blocks and data packs as `/solomining spawnat` (see [[Commands]]).
 
 ### Data-driven extension points
 
@@ -66,5 +104,5 @@ All integrations switch on automatically when the other mod is installed – not
 ### Recognising Solo Mining things from your mod
 
 - **Is this entity in a gate?** Its level is the dimension `solomining:dungeon`.
-- **Is this a gate monster?** Gate monsters are persistent and are removed by the mod when the run ends. Do not rely on custom NBT – there is none to read.
+- **Is this a gate monster?** Use `SoloMiningApi.isGateMonster(entity)`. Gate monsters are persistent and are removed by the mod when the run ends.
 - **Spawning in the gate world:** Solo Mining removes every mob in `solomining:dungeon` that it did not spawn itself, except named, leashed, ridden or owned animals and Loyal Companions. If your mod spawns things there, they will be removed (see `removeNaturalDungeonMonsters` / `removeNaturalDungeonCreatures`).

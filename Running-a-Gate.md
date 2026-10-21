@@ -82,7 +82,7 @@ Before an ability hits, the boss warns with **particles and a sound** (1.5 secon
 
 ## Rewards
 
-When the boss dies, a **reward chest** opens in the boss zone, with an **Exit Gate** right next to it. A **golden light beam** stands over the chest as long as something is left in it, so you find it from across the valley (server owners can turn it off with `rewardChestLightBeams`). The loot depends on the rank, the gate type, the area and the modifiers:
+When the boss dies, a **reward chest** opens in the boss zone, with an **Exit Gate** right next to it. The loot depends on the rank, the gate type, the area and the modifiers:
 
 - Hunter Coins, Essence Stones, Mana Crystals, Gate Fragments, Gate Key Fragments
 - The area's own currency (see [[Items and Blocks]])

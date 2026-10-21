@@ -29,5 +29,21 @@ These need operator rights (permission level 2) unless `adminCommandsRequireOp` 
 | `/solomining plaza set [radius]` | Make your position the **gate plaza** (radius 8–96, default 24). Natural gates then open there instead of next to players. |
 | `/solomining plaza info` | Show the plaza and how many gates stand there. |
 | `/solomining plaza clear` | Remove the plaza. |
+| `/solomining spawnat <pos> [rank] [type] [landscape] [ruler]` | Open a gate at a fixed position – for command blocks, data packs and adventure maps. Anyone may enter, and the rank stays as given. Example: `/solomining spawnat ~ ~ ~10 s_plus boss canyon 2`. |
 
 The plaza is saved per world. How many gates may stand there at once is set by `gatePlazaMaxPortals` (see [Configuration](Configuration#gate-access-and-gate-plaza)).
+
+### Test commands
+
+`/solomining test …` lets operators try everything directly in-game:
+
+| Command | What it does |
+|---|---|
+| `test gate <landscape> [rank] [type] [ruler]` | Open a gate next to you with exactly this landscape, rank, type and ruler (1 or 2). The rank is not recalculated from your gear. |
+| `test skip` | In a running gate: kill all normal monsters and the elite guardian – the ruler appears as usual. |
+| `test bosshealth <percent>` | Set the ruler's health to see its phases. |
+| `test monsters [area]` / `test bosses [area]` | Line up monsters or rulers in front of you, frozen and invulnerable, with their names. |
+| `test clean` | Remove that line-up again. |
+| `test gear` / `test items` | Put all gate gear, or all other Solo Mining items, into your inventory. |
+
+**Ranks:** `e d c b a s s_plus s_star` · **Types:** `normal treasure elite boss red s_star_special` · **Landscapes:** see [[Areas and Landscapes]].
