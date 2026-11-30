@@ -32,6 +32,7 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | `naturalPortalCheckIntervalSeconds` | `15` | How often (in seconds) the mod checks whether a gate is due. This does not change how often gates appear, only how precisely the timer is met. |
 | `naturalPortalPlayersPerPortal` | `3` | Gate throttling on servers. A PartyLink party always counts as one group. Without PartyLink, each group waits min(groups, this value) times longer, so a busy server does not get one gate per player. 1 = no throttling. |
 | `portalAllowedDimensions` | `["minecraft:overworld"]` | Dimensions in which gates may open, as full IDs (for example "minecraft:overworld" or "somemod:dimension"). Empty list = everywhere. Nether and End are excluded by default because the gate would land on the bedrock roof or over the void. |
+| `allowedGateRanks` | `[]` | Gate ranks that may appear, for example `["S"]` or `["C", "B", "A"]`. Possible values: E, D, C, B, A, S, S+, S*. A gate of another rank is moved to the nearest allowed one. Empty list = all ranks. |
 | `restrictManualPortalsToAllowedDimensions` | `true` | Also apply the dimension list to gates from the Gate Catalyst and /solomining spawn. Off = only natural gates are restricted. |
 | `naturalPortalMinDistance` | `18` | Minimum distance in blocks between the player and a natural gate. |
 | `naturalPortalMaxDistance` | `42` | Maximum distance in blocks between the player and a natural gate. |
@@ -73,6 +74,9 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 |---|---|---|
 | `globalMonsterHealthMultiplier` | `1.18` | Health multiplier for every gate monster, on top of the rank scaling. |
 | `globalMonsterDamageMultiplier` | `1.12` | Damage multiplier for every gate monster, on top of the rank scaling. |
+| `gearAdvantage` | `true` | **Gear advantage:** if the group's armor, toughness and weapon damage at the start of a run are above what the gate rank expects (upgraded gear from other mods, enchantments), the monsters of that run get weaker. Otherwise better gear only means a higher rank. |
+| `gearAdvantageStrength` | `0.6` | How strongly the advantage counts: 1% more gear power = this many percent less monster damage. |
+| `gearAdvantageMaxReduction` | `0.4` | Maximum reduction of monster damage (0.4 = 40%). Monster health drops by three quarters of this. |
 | `dungeonBossHealthMultiplier` | `5.0` | Additional health multiplier for the boss. |
 | `dungeonBossDamageMultiplier` | `1.45` | Additional damage multiplier for the boss. |
 | `worldBossDungeonBossHealthMultiplier` | `0.14` | Health multiplier when the boss is a World Bosses mob. Those are already very strong, so this is below 1. |
@@ -102,6 +106,7 @@ Ranks are written `E`, `D`, `C`, `B`, `A`, `S`, `S_PLUS` (S+) and `S_STAR` (S\*)
 | `allowExitDuringDungeon` | `true` | Players may leave while a run is in progress (Exit Crystal, /solomining exit). Red Gates block this anyway, see redGateLocksExit. |
 | `highlightRemainingMonsters` | `5` | When this many normal monsters or fewer are left, they glow through walls. 0 = off. |
 | `remainingMonsterPointer` | `10` | When this many normal monsters or fewer are left, an arrow in the action bar points to the nearest one. 0 = off. |
+| `bossTracker` | `true` | The boss and the Elite Guardian glow through walls, and an arrow in the action bar points to the nearest one, with its distance. |
 | `gateLightBeams` | `true` | A light beam in the color of the rank stands over every open gate in your world, so you can find it from far away. |
 | `runSummary` | `true` | After the boss, a summary in chat: time, monsters, deaths, secrets, Hunter points. |
 

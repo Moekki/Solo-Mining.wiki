@@ -38,6 +38,8 @@ The **info box** at the top of the screen shows the gate, how many monsters are 
 
 **No more searching for the last monster:** when only a few are left (5 by default) they **glow through walls**, and from 10 left an **arrow in the action bar** points to the nearest one, with its distance and whether it is above or below you.
 
+The same goes for the **boss and the elite guardian**: as long as one of them stands, it glows through walls and the arrow points to it (`bossTracker`).
+
 Monsters that join the fight later (boss minions, ambushes, waves from an event zone, a gate breaking open) **rise out of the ground** with dust and a sound, so you see where they come from.
 
 > [!TIP]

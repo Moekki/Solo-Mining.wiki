@@ -20,6 +20,7 @@
 | <img src="images/icons/void_chestplate.png" width="32"> **Gate gear** | Six armor sets with a blade, one per boss, with a set bonus against the dangers of its area. → [Items and Blocks](Items-and-Blocks#gate-gear) |
 | <img src="images/icons/hunter_coin.png" width="32"> **Hunter Shop and Hunter Rank** | Spend gate currencies at the trader, climb from Hunter Rank E to S. → [[Hunter Shop]] · [[Hunter Rank and Advancements]] |
 | <img src="images/icons/dungeon_exit_crystal.png" width="32"> **Fair death rules** | Rescue, Drop or Hardcore, announced before you start. → [[Death Modes]] |
+| <img src="images/icons/gate_tracker.png" width="32"> **14 languages** | English, German, Spanish, French, Turkish, Russian, Ukrainian, Polish, Italian, Brazilian Portuguese, Simplified and Traditional Chinese, Japanese and Korean – plus regional variants. Corrections from native speakers are welcome. |
 
 ## Pages
 

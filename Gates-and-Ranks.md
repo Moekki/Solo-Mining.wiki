@@ -14,13 +14,23 @@
 | <img src="images/icons/iron_chestplate.png" width="24"> Iron, gold | 3 |
 | <img src="images/icons/diamond_chestplate.png" width="24"> Diamond | 4 |
 | <img src="images/icons/netherite_chestplate.png" width="24"> Netherite | 5 |
-| World Bosses "Worldbreaker" gear | 6 |
+| Solo Mining gate gear (from the boss chests) | 4 |
+| World Bosses gear (Worldbreaker, Shadowbreaker) | 6 |
 
 **Weapon score** = your best sword, axe, mace, trident or bow anywhere in your inventory: wood/stone 1, gold 2, iron 3, diamond 4, netherite 5.
 
 **Gate score** = the higher of *armor score* and *weapon score − 1*. So a diamond sword alone does not push you above rank B.
 
 When the run starts, the rank is calculated again from **all ready players** (by default the strongest player counts, see `groupRankMode` in [[Configuration]]). With **3 or more ready players** the rank goes up by one step.
+
+> [!TIP]
+> **Only certain ranks?** Set `allowedGateRanks` in [[Configuration]], for example `["S"]` or `["C", "B", "A"]`. A gate of any other rank is moved to the nearest allowed one.
+
+### Gear advantage
+
+The rank only knows *what kind* of gear you wear. When a run starts, the mod also measures your **real stats** – armor, toughness and weapon damage, including upgrade levels from other mods (for example Shadowbreaker +5) – and compares them with what the rank expects (full netherite with a netherite sword is exactly what rank S expects).
+
+If the group is above that, **the monsters of this gate get weaker**: up to **40% less damage** and 30% less health. The chat tells you the bonus when the run starts. Settings: `gearAdvantage`, `gearAdvantageStrength`, `gearAdvantageMaxReduction`.
 
 ## The ranks
 
